@@ -1,0 +1,74 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# =========================
+# Unity cache / user files
+# =========================
+UserSettings/
+
+# =========================
+# OS / Editor files
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# IDE / Editor config
+# =========================
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.user
+*.userprefs
+*.suo
+*.tmp
+
+# =========================
+# Unity Addressables / Streaming cache (optional)
+# =========================
+# Uncomment if you do NOT want addressables cache in repo
+# /Assets/AddressableAssetsData/*/*.bin*
+
+# =========================
+# Crash reports
+# =========================
+sysinfo.txt
+
+# =========================
+# Unity meta exception
+# =========================
+# Keep meta files
+!*.meta
+
+# =========================
+# Build outputs
+# =========================
+*.apk
+*.aab
+*.exe
+*.app
+*.ipa
+*.xcodeproj
+*.unitypackage
+
+# =========================
+# Backup / autosave
+# =========================
+*.bak
+*.backup
+*.orig
